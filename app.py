@@ -7,7 +7,10 @@ print("Version 6: Search bar")
 print("Version 6.1: Fix search typo")
 print("HOTFIX: Security patch applied")
 print("Version 7: Half-baked analytics...")
+<<<<<<< HEAD
 print("Step 1: OK")
 raise RuntimeError("SECRET BUG")
 print("Step 3: OK")
 print("Step 4: OK")
+=======
+>>>>>>> parent of b95e765 (feat: step 2)
